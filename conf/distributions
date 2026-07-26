@@ -1,0 +1,7 @@
+Origin: hosttty
+Label: hosttty
+Codename: stable
+Architectures: amd64
+Components: main
+Description: hosttty apt repository
+SignWith: 0CFF35D250F80B26
