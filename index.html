@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>hosttty APT repository</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body{font:16px/1.6 system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1.25rem;color:#1a1a1a}
+  code{background:#f4f4f5;padding:.15em .4em;border-radius:.3em;font-size:.9em}
+  pre{background:#f4f4f5;padding:1rem;border-radius:.5em;overflow:auto}
+  h1{font-size:1.6rem}a{color:#0a7d72}
+</style>
+<h1>hosttty APT repository</h1>
+<p>This host serves signed <code>.deb</code> packages for
+  <a href="https://hosttty.com">hosttty</a> on Debian/Ubuntu. It is configured
+  automatically when you install the hosttty <code>.deb</code> — you should not
+  need to add it by hand.</p>
+<p>Manual setup (if ever needed):</p>
+<pre>curl -fsSL https://apt.hosttty.com/hosttty.gpg | sudo tee /etc/apt/keyrings/hosttty.gpg > /dev/null
+echo "deb [signed-by=/etc/apt/keyrings/hosttty.gpg] https://apt.hosttty.com stable main" \
+  | sudo tee /etc/apt/sources.list.d/hosttty.list
+sudo apt update && sudo apt install hosttty</pre>
+<p><small>Package index signed with GPG key
+  <code>803F6F19&nbsp;6DD0E98C&nbsp;C37FB3E8&nbsp;0CFF35D2&nbsp;50F80B26</code>.</small></p>
