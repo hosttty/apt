@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: hosttty
+Label: hosttty
+Codename: stable
+Date: Sun, 26 Jul 2026 10:29:03 UTC
+Architectures: amd64
+Components: main
+Description: hosttty apt repository
+MD5Sum:
+ 1de2fc2551e0f4230a957be79584f601 619 main/binary-amd64/Packages
+ b23c1798cd02d51f51eef4a5ed43e41d 426 main/binary-amd64/Packages.gz
+ 24420e4da2d7d39c5c2637e3962cc843 103 main/binary-amd64/Release
+SHA1:
+ 313d4f1b1f5c284751070c4c2b704a71e22504e0 619 main/binary-amd64/Packages
+ 2e0ce6ab2da374142932522b08bdd83690a47d98 426 main/binary-amd64/Packages.gz
+ 98f0c52ed226b61320dcd9c7a5824d059ccd255d 103 main/binary-amd64/Release
+SHA256:
+ 4ddd1fa04e1e3ee574efe0510e47f32d14f1e52987e99ea0442749bd3e5118de 619 main/binary-amd64/Packages
+ dd4e3bf3630998e0b3c86e96bd6c61166a01e02cdd0daa8875aa278a9069c507 426 main/binary-amd64/Packages.gz
+ e3714ecc9e14bb0cb41177422949174360edfadf556604f5d370fe315a4cd98d 103 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEgD9vGW3Q6YzDf7PoDP810lD4CyYFAmpl4W8ACgkQDP810lD4
+CyZQdRAAuIV3AhE8m7Uo+eZpGNZq2PdyqwFGke1RHGfp46pzLQo3OtdfAcJMOHRd
+JxKPO0DUg/Olp8Vpaix2QrjYwIijsM/Uj6Pu5qBI/TX6BnG28D0HVLI8LZuYmIBa
+KvcsfYF6YOJcggw6JSgeWQ8GX9TZcta/Gw0tM85Cqnz8qDMpC7UbicepZ3JLTaoL
+D6XnRG02lCryn7UPXsipNT8TJjCtRzsoVSdLOxzBtHbelvApg88YGt6vJAkLmDtT
+0+GU2nU2MHUPSeACrNcdy+cG5LJun9iL2dKAo7TWne1bcJ9pB8mKS5v7oNOQR+hX
+NJOmXaW8+bN167gOkoQULqXgaUIHXZkoVV+aAjUrGMkN3fHk9fRi0o/tb3Oe08DD
+29FF6CSuFwZazyakYdIjoXHrOYvG6fxufrWI36GC6ic9cqsaoX/JBj3HCG+p0R3r
+4LLUj9zaDzdzj8MsNIZLwskMj1MKpTmnkmSI213Q4QFVOZf+QJlo3grN57yTeUy5
+YObehx36OmYCX0bAU0pSFeq0LKdCj2n+z2xFmVzPbSNUAO8qeOUVP0+hGcNrkWWJ
+gL3x9F7WvHimiqPCD5KhtzOUNoYssLMSJf67G3b0qHiUG21t03Tbz9c00TnJGz4U
+B/HPYHSTw2D2ZHVDLGWbZzi7L5DBJbrFJKFCNl/LoQc3uo3Komw=
+=tiua
+-----END PGP SIGNATURE-----
