@@ -1,0 +1,17 @@
+Package: hosttty
+Version: 0.1.2
+Architecture: amd64
+Installed-Size: 33413
+Maintainer: HOSTTTY (SMC-PRIVATE) LIMITED
+Homepage: https://hosttty.com
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: net
+Filename: pool/main/h/hosttty/hosttty_0.1.2_amd64.deb
+Size: 12577244
+SHA256: 71e7e80c6cd12299ce6bf9fe9aec089a30fa1b54948308b3684f5db4b9ae474d
+SHA1: f2c0a323c95f10a97ac725eb40b6acad5e3934f7
+MD5sum: e870dadf12e659557416b0fe34b6a494
+Description: Fast, secure SSH client and terminal.
+ hosttty is a fast, cross-platform SSH client and terminal: connections, keys, SFTP, snippets, and split-pane sessions in one place. Secrets stay in the OS keychain; no account required.
+

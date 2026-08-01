@@ -1,0 +1,5 @@
+Component: main
+Origin: hosttty
+Label: hosttty
+Architecture: amd64
+Description: hosttty apt repository
