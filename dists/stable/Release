@@ -1,19 +1,19 @@
 Origin: hosttty
 Label: hosttty
 Codename: stable
-Date: Sat, 01 Aug 2026 05:51:50 UTC
+Date: Sun, 11 Oct 2026 11:20:52 UTC
 Architectures: amd64
 Components: main
 Description: hosttty apt repository
 MD5Sum:
- 1548d8dc44e223aee273e3f4802c7dc5 721 main/binary-amd64/Packages
- f155767d8172c2e0a580b3147b596406 496 main/binary-amd64/Packages.gz
+ 6699d71d9e6d4039a70d78848d3e756d 721 main/binary-amd64/Packages
+ acf3b5e978b1bf4956b88782d58e419e 497 main/binary-amd64/Packages.gz
  24420e4da2d7d39c5c2637e3962cc843 103 main/binary-amd64/Release
 SHA1:
- c47c2ff3f15e0485cfd8c4dfc49390f9e6bf18c7 721 main/binary-amd64/Packages
- d33cec4e81f5cf6db29aee65fa68c61a3c5c126e 496 main/binary-amd64/Packages.gz
+ 17ccea863e57463ae01b92a8c23e245e522b5c42 721 main/binary-amd64/Packages
+ 0b73fb4e53666c2cf13efc8dce940b7ba0ee4865 497 main/binary-amd64/Packages.gz
  98f0c52ed226b61320dcd9c7a5824d059ccd255d 103 main/binary-amd64/Release
 SHA256:
- d9721753525eeab4fd359e5cabbaeed4455ae37ab1b25a911615d8d615d29dea 721 main/binary-amd64/Packages
- 4c79d9ab588c0adc4932189f3a2c4083246ff835fee06c5bf6843ccc1639d61a 496 main/binary-amd64/Packages.gz
+ 040613062887887086e214f058776d51be6ee3e7242d64531024af7f0fa37c42 721 main/binary-amd64/Packages
+ 56ca64e59114ad07b18056313d54f453067565e7d91edb7504a7d2a6f3abbbcb 497 main/binary-amd64/Packages.gz
  e3714ecc9e14bb0cb41177422949174360edfadf556604f5d370fe315a4cd98d 103 main/binary-amd64/Release
